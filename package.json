@@ -1,0 +1,20 @@
+{
+  "name": "target-manager",
+  "version": "1.0.0",
+  "description": "Manual Target Manager for security assessments - track targets, ports, services and vulnerability checklists",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["target-manager", "security", "checklist", "pentest"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "lowdb": "^1.0.0",
+    "uuid": "^9.0.0",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2"
+  }
+}
